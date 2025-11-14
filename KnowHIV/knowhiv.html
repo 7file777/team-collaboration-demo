@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KnowHIV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">
+        <div class="logo-icon">❤</div>
+        <span>KnowHIV</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#testing">Testing</a>
+        <a href="#about">About</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section">
+      <img src="c:\Users\C204-36\Desktop\KnowHIV\pvrty.jpg" class="hero-image" />
+      <div class="hero-text">
+        <h1>Hope. Recovery. Strength.</h1>
+        <p>People living with HIV can live long, healthy, and fulfilling lives.</p>
+      </div>
+    </section>
+
+    <!-- WHAT DO WE DO -->
+    <section class="section section-what">
+      <div class="container">
+        <h2 class="section-title"><span class="accent">WHAT</span> DO WE DO?</h2>
+
+        <div class="cards">
+
+          <article class="card">
+            <div class="card-top card-1">SEXUAL HEALTH</div>
+            <div class="card-bottom">HIV prevention, safe sex awareness, and sexual health education.</div>
+          </article>
+
+          <article class="card">
+            <div class="card-top card-2">HIV EDUCATION</div>
+            <div class="card-bottom">Learn how HIV is spread and how to protect yourself.</div>
+          </article>
+
+          <article class="card">
+            <div class="card-top card-3">MENTAL HEALTH</div>
+            <div class="card-bottom">Support for anxiety, fear, and emotional wellness.</div>
+          </article>
+
+          <article class="card">
+            <div class="card-top card-4">CARE & SUPPORT</div>
+            <div class="card-bottom">Guidance on HIV treatment, support options, and living positively.</div>
+          </article>
+
+          <article class="card">
+            <div class="card-top card-5">COMMUNITY</div>
+            <div class="card-bottom">Access to HIV-friendly clinics and support groups.</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTING SECTION -->
+    <section id="testing" class="section section-light">
+      <div class="container">
+        <h2 class="section-heading">Testing Near You</h2>
+        <p class="section-text">Use GPS or browse the HIV testing areas in Cavite.</p>
+
+        <button class="btn-primary" onclick="findTesting()">Use My Location</button>
+
+        <div class="map-wrapper">
+          <iframe
+            id="map-frame"
+            class="map-frame"
+            src="https://www.google.com/maps?q=HIV%20testing%20near%20Cavite&z=11&output=embed"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="testing-list">
+          <h3 class="testing-title">Example HIV Testing Centers in Cavite</h3>
+
+          <article class="test-card">
+            <h4>📍 Dasmariñas City Health Office</h4>
+            <p>Brgy. Zone IV, Dasmariñas</p>
+          </article>
+
+          <article class="test-card">
+            <h4>📍 Emilio Aguinaldo College Medical Center</h4>
+            <p>Burol, Dasmariñas</p>
+          </article>
+
+          <article class="test-card">
+            <h4>📍 Bacoor Social Hygiene Clinic</h4>
+            <p>Molino Road, Bacoor</p>
+          </article>
+
+          <article class="test-card">
+            <h4>📍 Imus City Health Office</h4>
+            <p>Poblacion, Imus</p>
+          </article>
+
+          <article class="test-card">
+            <h4>📍 General Trias City Health Office</h4>
+            <p>Poblacion, GenTri</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-light">
+      <div class="container about-container">
+        <h2 class="section-heading reveal">About KnowHIV</h2>
+
+        <p class="section-text about-intro reveal">
+          KnowHIV is dedicated to educating Filipinos about HIV awareness,
+          prevention, testing, and support.
+        </p>
+
+        <div class="mission-vision">
+
+          <article class="mv-card reveal">
+            <div class="mv-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>To provide accurate, stigma-free HIV education and accessible support for Filipinos.</p>
+          </article>
+
+          <article class="mv-card reveal">
+            <div class="mv-icon">🌈</div>
+            <h3>Our Vision</h3>
+            <p>A fully informed Filipino community free from HIV stigma and empowered for a healthier future.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section section-team">
+      <div class="container">
+        <h2 class="section-heading reveal">Our Perfect Team</h2>
+        <p class="section-text about-intro reveal">Meet the people behind KnowHIV.</p>
+
+        <div class="team-grid">
+
+          <article class="team-card reveal">
+            <img src="https://via.placeholder.com/180" class="team-photo" />
+            <h3>John Danielle Guinauli</h3>
+            <p class="role">Project Leader</p>
+          </article>
+
+          <article class="team-card reveal">
+            <img src="https://via.placeholder.com/180" class="team-photo" />
+            <h3>Miguel Abaya Lapie</h3>
+            <p class="role">Lead Designer</p>
+          </article>
+
+          <article class="team-card reveal">
+            <img src="https://via.placeholder.com/180" class="team-photo" />
+            <h3>Lowell Edrielle Perena</h3>
+            <p class="role">Developer</p>
+          </article>
+
+          <article class="team-card reveal">
+            <img src="https://via.placeholder.com/180" class="team-photo" />
+            <h3>Steven Cante</h3>
+            <p class="role">Research Analyst</p>
+          </article>
+
+          <article class="team-card reveal">
+            <img src="https://via.placeholder.com/180" class="team-photo" />
+            <h3>Christian Guijo Lisama</h3>
+            <p class="role">Content Creator</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-contact">
+      <div class="container contact-inner">
+
+        <h2>Get in Touch</h2>
+
+        <div class="contact-info">
+          <p>📞 Phone: +63 900 000 0000</p>
+          <p>✉ Email: info@knowhiv.ph</p>
+          <p>📍 Cavite, Philippines</p>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="YOUR NAME *" />
+          <input type="email" placeholder="YOUR EMAIL *" />
+          <input type="text" placeholder="YOUR PHONE *" />
+          <textarea placeholder="YOUR MESSAGE *"></textarea>
+          <button type="button" class="btn-contact">Send Message</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // GPS Map Update
+    function findTesting() {
+      if (!navigator.geolocation) return alert("GPS not supported.");
+
+      navigator.geolocation.getCurrentPosition(
+        function(pos) {
+          const lat = pos.coords.latitude;
+          const lng = pos.coords.longitude;
+          document.getElementById("map-frame").src =
+            `https://www.google.com/maps?q=HIV%20testing@${lat},${lng}&z=14&output=embed`;
+        },
+        function() {
+          alert("Please allow location access.");
+        }
+      );
+    }
+
+    // Scroll Reveal Animation
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    });
+
+    document.querySelectorAll(".reveal").forEach(el => obs.observe(el));
+
+  </script>
+
+</body>
+</html>
